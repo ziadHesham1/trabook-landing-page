@@ -16,11 +16,7 @@
   left: 100%;
 }
 
-.features-header .section-subtitle {
-  max-width: 500px;
 
-  text-align: center;
-}
 .features-header {
   display: flex;
   position: relative;

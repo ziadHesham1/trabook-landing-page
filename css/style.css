@@ -1,6 +1,21 @@
 @import url("variables.css");
 @import url("global.css");
 @import url("components.css");
-@import url("hero.css");
-@import url("features.css");
+@import url("hero_section.css");
+@import url("features_section.css");
+@import url("deals_section.css");
+@import url("plans_section.css");
+@import url("testimonials_section.css");
 
+.blog-card {
+  /* background-color: red; */
+  border: 2px solid rgba(102, 102, 102, 0.08);
+  border-radius: 12px;
+  box-sizing: border-box;
+  margin: 8px;
+  position: relative;
+  max-width: 270px;
+}
+.blog-image{
+    width: 260px;
+}

@@ -43,32 +43,30 @@ span {
   color: var(--text-color);
   margin-top: 14px;
   
+    max-width: 500px;
+  text-align: center;
   /* margin-bottom: 64px; */
 }
 
 /* Temporary section placeholders */
 /* #features, */
-#deals,
-#vacation-plans,
-#Testimonials,
-#blog,
+/* #deals, */
+/* #vacation-plans, */
+/* #Testimonials, */
+/* #blog, */
 #subscribe,
 #footer,
 #footer-bottom {
   height: 400px;
 }
-
-#vacation-plans {
-  background-color: #d9f2dc;
-}
-
+/* 
 #Testimonials {
   background-color: #e9ddff;
 }
 
 #blog {
   background-color: #fff1b8;
-}
+} */
 
 #subscribe {
   background-color: #ffd6e5;
@@ -80,4 +78,7 @@ span {
 
 #footer-bottom {
   background-color: #dce1e8;
+}
+.row{
+  display:flex;
 }
