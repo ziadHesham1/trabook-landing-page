@@ -54,7 +54,7 @@ span {
 /* #vacation-plans, */
 /* #Testimonials, */
 /* #blog, */
-#subscribe,
+/* #subscribe, */
 #footer,
 #footer-bottom {
   height: 400px;
@@ -68,9 +68,9 @@ span {
   background-color: #fff1b8;
 } */
 
-#subscribe {
+/* #subscribe {
   background-color: #ffd6e5;
-}
+} */
 
 #footer {
   background-color: #ccefeb;
