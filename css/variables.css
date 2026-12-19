@@ -1,0 +1,27 @@
+:root {
+  --heading-font: "Volkhov", serif;
+  --body-font: "Poppins", sans-serif;
+
+  /* Primary Colors */
+  --primary-color: #fa7436;
+  --heading-color: #222222;
+
+  /* Secondary Colors */
+  --blue-color: #4086f4;
+  --yellow-color: #ffb60a;
+
+  /* Text Colors */
+  --dark-text-color: #444444;
+  --text-color: #666666;
+
+  /* Icon Colors */
+  --muted-color: #999999;
+  --border-color: #e5e5e5;
+
+  /* Background Colors */
+  --background-color: #fefcfb;
+  --secondary-background: #f7f8fc;
+  --white-color: #ffffff;
+
+  --btn-radius: 5px;
+}

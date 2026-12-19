@@ -1,0 +1,71 @@
+@import url("variables.css");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--body-font);
+  background-color: var(--background-color);
+}
+
+h1,
+h2 {
+  font-family: var(--heading-font);
+}
+
+button,
+input {
+  font-family: inherit;
+}
+span {
+  color: var(--primary-color);
+}
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.container {
+  width: 1170px;
+  margin: 0 auto;
+}
+/* Temporary section placeholders */
+/* #features, */
+#deals,
+#vacation-plans,
+#Testimonials,
+#blog,
+#subscribe,
+#footer,
+#footer-bottom {
+  height: 400px;
+}
+
+
+
+
+#vacation-plans {
+  background-color: #d9f2dc;
+}
+
+#Testimonials {
+  background-color: #e9ddff;
+}
+
+#blog {
+  background-color: #fff1b8;
+}
+
+#subscribe {
+  background-color: #ffd6e5;
+}
+
+#footer {
+  background-color: #ccefeb;
+}
+
+#footer-bottom {
+  background-color: #dce1e8;
+}
