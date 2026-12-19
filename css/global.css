@@ -31,6 +31,21 @@ span {
   width: 1170px;
   margin: 0 auto;
 }
+.section-title {
+  font-size: 48px;
+  font-weight: 700;
+  font-family: var(--heading-font);
+}
+.section-subtitle {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  color: var(--text-color);
+  margin-top: 14px;
+  
+  /* margin-bottom: 64px; */
+}
+
 /* Temporary section placeholders */
 /* #features, */
 #deals,
@@ -42,9 +57,6 @@ span {
 #footer-bottom {
   height: 400px;
 }
-
-
-
 
 #vacation-plans {
   background-color: #d9f2dc;

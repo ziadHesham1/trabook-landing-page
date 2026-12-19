@@ -47,14 +47,6 @@
   font-weight: 700;
   font-family: var(--heading-font);
 }
-.hero-content {
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 40px;
-  color: var(--text-color);
-  margin-bottom: 64px;
-}
-
 
 .hero-img {
   /* width: 785px; */
