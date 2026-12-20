@@ -7,7 +7,7 @@ html += `
           <p class="hero-title">
             Get started your exciting <span>journey</span> with us.
           </p>
-          <p class="section-subtitle">
+          <p class="hero-section-subtitle">
             A Team of experienced tourism professionals will provide you with
             the best advice and tips for your desire place.
           </p>

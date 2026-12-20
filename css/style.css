@@ -6,7 +6,15 @@
 @import url("deals_section.css");
 @import url("plans_section.css");
 @import url("testimonials_section.css");
+@import url("subscribe_section.css");
+#footer-bottom{
+  padding-top: 20px;
+}
 
+#footer>div>div{
+display: flex;
+justify-content: space-between;
+}
 .blog-card {
   /* background-color: red; */
   border: 2px solid rgba(102, 102, 102, 0.08);
@@ -19,46 +27,47 @@
 .blog-image {
   width: 260px;
 }
-#subscribe {
-  margin: 60px;
+/* footer */
+
+
+.footer-column1{
+  max-width: 254px;
+}
+.footer-column-title{
+  /* 18 simibold line 26  */
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 500;
+}
+#footer>div>div>div{
+  padding: 20px;
+}
+.footer-content {
+  color: var(--text-color);
+  /* text-decoration: line-through; */
+  padding: 4px;
+  font-size: 16px;
+  line-height: 32px;
+  font-weight: 400;
+}
+/* bottom-footer */
+.divider {
+  border-top: 1px solid var(--border-color);
+}
+.footer-bottom-row{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  /* align-items: space-between; */
+  /* height: 400px; */
 }
 
-.subscribe-background {
-  height: 416px;
-  background-image: url("../assets/subscribe_background.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.subscribe-content {
-  color: white;
-  max-width: 700px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.subscribe-content > .section-title {
-  text-align: center;
-  margin-bottom: 64px;
-}
-.subscribe-content >div> input {
-  border: none;
-  border-radius: 10px;
-  padding: 22px;
-  width: 664px;
-}
-.subscribe-content > .row {
-position: relative;
-}
-.subscribe-button{
-    
-     position: absolute;
-  top: 6px;
-    right: 20px;
+.footer-bottom-row > p {
+  color: var(--text-color);
+  /* text-decoration: line-through; */
+  border-radius: 8px;
+  padding: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
 }

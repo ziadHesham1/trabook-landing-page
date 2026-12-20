@@ -1,15 +1,13 @@
 #features {
   background-color: var(--secondary-background);
-  padding-top: 60px;
-  padding-bottom: 30px;
+  /* padding-top: 60px; */
+  /* padding-bottom: 30px; */
 }
 
 .features-header .section-title {
   text-align: center;
 }
-.features-header > div {
-  padding: 30px;
-}
+
 .features-header > img {
   padding: 30px;
   position: absolute;
