@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trabook | Travel Agency</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="style.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Volkhov:wght@400;700&display=swap"
       rel="stylesheet"
@@ -33,10 +33,94 @@
     </div>
 
     <!-- Hero -->
-    <div id="hero" class="section"></div>
+    <div id="hero" class="section">
+      <div class="hero-main">
+        <div class="hero-text">
+          <p class="hero-title">
+            Get started your exciting <span>journey</span> with us.
+          </p>
+          <p class="hero-section-subtitle">
+            A Team of experienced tourism professionals will provide you with
+            the best advice and tips for your desire place.
+          </p>
+          <a href="" class="btn outline-button">Discover Now</a>
+        </div>
+        <img class="hero-img" src="./assets/hero_Image.png" alt="" />
+      </div>
+      <div class="trip-search">
+        <div>
+          <select aria-label="Location">
+            <option value="" disabled selected hidden>Location</option>
+            <option value="cairo">Cairo</option>
+            <option value="alexandria">Alexandria</option>
+            <option value="luxor">Luxor</option>
+            <option value="aswan">Aswan</option>
+          </select>
+          <p>where are you going</p>
+        </div>
+        <div>
+          <select aria-label="Date">
+            <option value="" disabled selected hidden>Date</option>
+            <option value="2027-01-15">15 January 2027</option>
+            <option value="2027-02-15">15 February 2027</option>
+            <option value="2027-03-15">15 March 2027</option>
+          </select>
+          <p>when will you go</p>
+        </div>
+        <div>
+          <select aria-label="Guest">
+            <option value="" disabled selected hidden>Guest</option>
+            <option value="1">1 guest</option>
+            <option value="2">2 guests</option>
+            <option value="3">3 guests</option>
+            <option value="4">4 guests</option>
+            <option value="5">5 guests</option>
+          </select>
+          <p>Number of guest</p>
+        </div>
+        <a class="btn primary-button">Explore Now</a>
+      </div>
+    </div>
 
     <!-- Features  -->
-    <div class="section" id="features"></div>
+    <div class="section" id="features">
+      <div class="features-header">
+        <div>
+          <p class="section-title">Things you need <span>to do</span>
+          </p>
+          <p class="section-subtitle">
+            We ensure that you’ll embark on a perfectly planned, safe vacation
+            at a price you can afford.
+          </p>
+        </div>
+        <img src="./assets/plans.png" alt="" />
+      </div>
+      <div>
+        <div class="cards-container">
+          <div class="card">
+            <img class="icon" src="./assets/icon_1.svg" alt="" />
+            <p class="card-title">Sign Up</p>
+            <p class="card-subtitle">
+              Completes all the work associated with planning and processing
+            </p>
+          </div>
+          <div class="card">
+            <img class="icon" src="./assets/icon_2.svg" alt="" />
+            <p class="card-title">Worth of Money</p>
+            <p class="card-subtitle">
+              After successful access then book from exclusive deals & pricing
+            </p>
+          </div>
+          <div class="card">
+            <img class="icon" src="./assets/icon_3.svg" alt="" />
+            <p class="card-title">Exciting Travel</p>
+            <p class="card-subtitle">
+              Start and explore a wide range of exciting travel experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Deals -->
     <div class="section" id="deals">
@@ -46,7 +130,100 @@
         journey.
       </p>
       <div>
-        <div id="deals-cards" class="cards-container"></div>
+        <div id="deals-cards" class="cards-container">
+          <div class="deal-card">
+            <img class="deal-image" src="./assets/image.png" alt="" />
+            <a class="btn primary-button deal-book-button">Book Now</a>
+            <div class="deal-details">
+              <div class="row deal-summary">
+                <p class="deal-title">Madrid</p>
+                <div class="row deal-rating">
+                  <img class="deal-rating-icon" src="./assets/star.svg" alt="" />
+                  <p class="deal-rating-value">4.8</p>
+                </div>
+              </div>
+              <div class="deal-booking">
+                <div class="row deal-location">
+                  <img class="deal-location-icon" src="./assets/location.svg" alt="" />
+                  <p class="deal-location-name">Spain</p>
+                </div>
+                <div class="row deal-prices">
+                  <p class="deal-original-price">$950</p>
+                  <p class="deal-discount-price">$850</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="deal-card">
+            <img class="deal-image" src="./assets/image.png" alt="" />
+            <a class="btn primary-button deal-book-button">Book Now</a>
+            <div class="deal-details">
+              <div class="row deal-summary">
+                <p class="deal-title">Firenze</p>
+                <div class="row deal-rating">
+                  <img class="deal-rating-icon" src="./assets/star.svg" alt="" />
+                  <p class="deal-rating-value">4.5</p>
+                </div>
+              </div>
+              <div class="deal-booking">
+                <div class="row deal-location">
+                  <img class="deal-location-icon" src="./assets/location.svg" alt="" />
+                  <p class="deal-location-name">Italy</p>
+                </div>
+                <div class="row deal-prices">
+                  <p class="deal-original-price">$850</p>
+                  <p class="deal-discount-price">$750</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="deal-card">
+            <img class="deal-image" src="./assets/image.png" alt="" />
+            <a class="btn primary-button deal-book-button">Book Now</a>
+            <div class="deal-details">
+              <div class="row deal-summary">
+                <p class="deal-title">Paris</p>
+                <div class="row deal-rating">
+                  <img class="deal-rating-icon" src="./assets/star.svg" alt="" />
+                  <p class="deal-rating-value">4.4</p>
+                </div>
+              </div>
+              <div class="deal-booking">
+                <div class="row deal-location">
+                  <img class="deal-location-icon" src="./assets/location.svg" alt="" />
+                  <p class="deal-location-name">France</p>
+                </div>
+                <div class="row deal-prices">
+                  <p class="deal-original-price">$699</p>
+                  <p class="deal-discount-price">$599</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="deal-card">
+            <img class="deal-image" src="./assets/image.png" alt="" />
+            <a class="btn primary-button deal-book-button">Book Now</a>
+            <div class="deal-details">
+              <div class="row deal-summary">
+                <p class="deal-title">London</p>
+                <div class="row deal-rating">
+                  <img class="deal-rating-icon" src="./assets/star.svg" alt="" />
+                  <p class="deal-rating-value">4.8</p>
+                </div>
+              </div>
+              <div class="deal-booking">
+                <div class="row deal-location">
+                  <img class="deal-location-icon" src="./assets/location.svg" alt="" />
+                  <p class="deal-location-name">UK</p>
+                </div>
+                <div class="row deal-prices">
+                  <p class="deal-original-price">$850</p>
+                  <p class="deal-discount-price">$850</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -56,7 +233,65 @@
       <p class="section-subtitle">
         Plan your perfect vacation with our travel agency. Choose among hundreds
       </p>
-      <div id="plans-cards" class="cards-container"></div>
+      <div id="plans-cards" class="cards-container">
+        <div class="plan-card">
+          <img class="plan-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <div class=" plan-summary-row1">
+              <p class="plan-title">Rome, Italy</p>
+              <p class="plan-price">$5,420k</p>
+            </div>
+            <div class="  plan-summary-row2">
+              <div class="row plan-location">
+                <img class="plan-icon" src="./assets/location_arrow.svg" alt="" />
+                <p class="plan-location-name">10 Days Trip</p>
+              </div>
+              <div class="row plan-rating">
+                <img class="plan-icon" src="./assets/star.svg" alt="" />
+                <p class="plan-rating-value">4.8</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="plan-card">
+          <img class="plan-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <div class=" plan-summary-row1">
+              <p class="plan-title">London, UK</p>
+              <p class="plan-price">$2,420k</p>
+            </div>
+            <div class="  plan-summary-row2">
+              <div class="row plan-location">
+                <img class="plan-icon" src="./assets/location_arrow.svg" alt="" />
+                <p class="plan-location-name">7 Days Trip</p>
+              </div>
+              <div class="row plan-rating">
+                <img class="plan-icon" src="./assets/star.svg" alt="" />
+                <p class="plan-rating-value">4.7</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="plan-card">
+          <img class="plan-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <div class=" plan-summary-row1">
+              <p class="plan-title">Osaka, Japan</p>
+              <p class="plan-price">$5,420k</p>
+            </div>
+            <div class="  plan-summary-row2">
+              <div class="row plan-location">
+                <img class="plan-icon" src="./assets/location_arrow.svg" alt="" />
+                <p class="plan-location-name">10 Days Trip</p>
+              </div>
+              <div class="row plan-rating">
+                <img class="plan-icon" src="./assets/star.svg" alt="" />
+                <p class="plan-rating-value">4.8</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- Testimonials -->
@@ -78,7 +313,36 @@
     <!-- Blog -->
     <div class="section" id="blog">
       <p class="section-title">Get update with <span>latest blog</span></p>
-      <div id="blog-cards" class="cards-container"></div>
+      <div id="blog-cards" class="cards-container">
+        <div class="blog-card">
+          <img class="blog-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <p class="plan-title">The Amazing Difference a Year of Travelling.</p>
+            <p class="plan-location-name">July 27, 2021</p>
+          </div>
+        </div>
+        <div class="blog-card">
+          <img class="blog-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <p class="plan-title">Travel far enough, you meet yourself.</p>
+            <p class="plan-location-name">July 27, 2021</p>
+          </div>
+        </div>
+        <div class="blog-card">
+          <img class="blog-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <p class="plan-title">How to Save Money While Visiting Africa.</p>
+            <p class="plan-location-name">July 27, 2021</p>
+          </div>
+        </div>
+        <div class="blog-card">
+          <img class="blog-image" src="./assets/image.png" alt="" />
+          <div class="plan-details">
+            <p class="plan-title">Reflections on 5 Months of Travel: Time to Hang</p>
+            <p class="plan-location-name">July 27, 2021</p>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- Subscribe -->
@@ -95,7 +359,53 @@
     </div>
 
     <!-- Footer -->
-    <div class="section" id="footer"></div>
+    <div class="section" id="footer">
+      <div class="container">
+        <div class="row footer-row">
+          <div class="footer-column1">
+            <div class="navbar-title">
+              <h2>Trabook</h2>
+              <img src="./assets/title_icon.svg" alt="" />
+            </div>
+            <p class="footer-content">
+              Book your trip in minute, get full Control for much longer.
+            </p>
+            <div class="row">
+              <div class="icon-btn shadow-icon-button">
+                <img src="./assets/facebook.svg" alt="" />
+              </div>
+              <div class="icon-btn primary-icon-button">
+                <img src="./assets/instagram.svg" alt="" />
+              </div>
+              <div class="icon-btn shadow-icon-button">
+                <img src="./assets/twitter.svg" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="row footer-links">
+            <div class="footer-column2">
+              <p class="footer-column-title">Company</p>
+              <a class="footer-content">About</a>
+              <a class="footer-content">Careers</a>
+              <a class="footer-content">Logistic</a>
+              <a class="footer-content">Privacy & Policy</a>
+            </div>
+            <div class="footer-column3">
+              <p class="footer-column-title">Contact</p>
+              <a class="footer-content">Help/FAQ</a>
+              <a class="footer-content">Press</a>
+              <a class="footer-content">Affiliates</a>
+            </div>
+            <div class="footer-column4">
+              <p class="footer-column-title">More</p>
+              <a class="footer-content">Press Centre</a>
+              <a class="footer-content">Our Blog</a>
+              <a class="footer-content">Low fare tips</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <hr class="divider container" />
     <!-- Footer Bottom -->
@@ -106,12 +416,5 @@
       </div>
     </div>
 
-    <script src="js/hero.js"></script>
-    <script src="js/features.js"></script>
-    <script src="js/deals.js "></script>
-    <script src="js/plans.js"></script>
-    <script src="js/testimonials.js"></script>
-    <script src="js/blog.js"></script>
-    <script src="js/footer.js"></script>
   </body>
 </html>
