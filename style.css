@@ -389,6 +389,18 @@ span {
 
 /* ==================== Plans Section ==================== */
 
+.plans-header {
+  position: relative;
+  text-align: center;
+}
+
+.plans-header > img {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  margin-left: 30px;
+}
+
 .plan-card {
   /* background-color: red; */
   border: 2px solid rgba(102, 102, 102, 0.08);
