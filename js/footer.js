@@ -3,7 +3,7 @@ var html = "";
 
 html += `
   <div class="container">
-        <div class="row">
+        <div class="row footer-row">
           <div class="footer-column1">
             <div class="navbar-title">
               <h2>Trabook</h2>

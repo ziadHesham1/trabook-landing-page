@@ -11,9 +11,9 @@
   padding-top: 20px;
 }
 
-#footer>div>div{
-display: flex;
-justify-content: space-between;
+.footer-row {
+  justify-content: space-between;
+  align-items: flex-start;
 }
 .blog-card {
   /* background-color: red; */
@@ -32,15 +32,19 @@ justify-content: space-between;
 
 .footer-column1{
   max-width: 254px;
+  padding: 20px 0;
+}
+.footer-links {
+  width: 50%;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 0;
 }
 .footer-column-title{
   /* 18 simibold line 26  */
   font-size: 18px;
   line-height: 26px;
   font-weight: 500;
-}
-#footer>div>div>div{
-  padding: 20px;
 }
 .footer-content {
   color: var(--text-color);
