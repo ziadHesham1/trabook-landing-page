@@ -59,7 +59,7 @@ span {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  padding-top: 60px;
+  padding: 60px 24px;
 }
 .container {
   width: var(--body-width);
@@ -424,10 +424,8 @@ span {
   box-sizing: border-box;
   margin: 8px;
   position: relative;
-    overflow: hidden;
-      width: 370px;
-
-
+  overflow: hidden;
+  width: 370px;
 }
 .plan-image {
   display: block;
@@ -435,7 +433,6 @@ span {
   height: 320px;
   object-fit: cover;
   border-radius: 12px;
-
 }
 
 .plan-details {
@@ -559,6 +556,24 @@ span {
 
 #footer-bottom {
   padding-top: 20px;
+}
+.dots-row{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.selected-dot-indicator {
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  width: 14px;
+  height: 14px;
+  margin: 4px;
+}
+.dot-indicator {
+  border-radius: 50%;
+  background-color: var(--border-color);
+  width: 10px;
+  height: 10px;
 }
 
 .footer-row {
