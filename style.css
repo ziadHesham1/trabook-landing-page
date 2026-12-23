@@ -225,19 +225,21 @@ span {
 }
 /* ----- trip-search ------*/
 .trip-search {
-  margin: 64px;
+  margin: 60px auto 64px;
+  max-width: 100%;
+  box-sizing: border-box;
   border-radius: 10px;
   background-color: white;
   /* width: 70%; */
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-around;
   align-items: center;
-  margin-top: 60px;
   box-shadow: 0 2px 80px 2px rgba(0, 0, 0, 0.06);
 }
 .trip-search > div {
   padding: 16px;
-  margin: 24px;
+  margin: 16px;
 }
 .trip-search > a {
   /* padding: 24px; */
