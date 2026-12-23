@@ -58,9 +58,6 @@ trabook-landing-page/
 
 This started as HTML4/CSS2 practice and includes selected modern features, such as Flexbox, CSS variables, rounded corners, and sticky positioning.
 
-## Current Scope
-
-This is a front-end learning project. Booking, login, sign-up, search, newsletter submission, and carousel controls are visual placeholders. Responsive behavior is still being improved, with the desktop design as the main reference.
 
 ## Design Credit
 
